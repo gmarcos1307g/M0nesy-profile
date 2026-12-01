@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Perfil estilo HLTV, história, estatísticas e coleção de stickers de m0NESY, jogador profissional de Counter-Strike 2.">
+  <title>m0NESY - HLTV.org | Perfil de Jogador CS2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Barra de Navegação Superior Estilo HLTV -->
+  <header class="hltv-navbar">
+    <div class="nav-container">
+      <a class="hltv-logo" href="#inicio" aria-label="HLTV m0NESY Perfil">
+        <span class="logo-box">M0nesy Profile</span>
+        <span class="logo-sub">CS2 DATABASE</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio" class="active">Perfil</a>
+        <a href="#historia">Carreira & Times</a>
+        <a href="#estatisticas">Estatísticas</a>
+        <a href="#colecao">Stickers (Loja)</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button class="cart-open" id="openCart" aria-label="Abrir carrinho">
+        🛒 Carrinho <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="hltv-main">
+    <!-- Breadcrumb estilo HLTV -->
+    <div class="breadcrumb">
+      <span>Players</span> &rsaquo; <span>Russia</span> &rsaquo; <strong>Ilya 'm0NESY' Osipov</strong>
+    </div>
+
+    <!-- Card Principal de Perfil do Jogador (Estilo HLTV Player Overview) -->
+    <section class="hltv-box player-overview" id="inicio">
+      <div class="player-photo-wrap">
+        <div class="team-watermark">FALCONS</div>
+        <img
+          src="img/profile m0nesy.webp"
+          alt="Foto oficial do jogador Ilya 'm0NESY' Osipov"
+          class="player-photo"
+          onerror="this.onerror=null; this.src='https://static.wikia.nocookie.net/cswikia/images/8/87/M0NESY_G2_2024.png';"
+        >
+      </div>
+
+      <div class="player-details">
+        <div class="player-header-top">
+          <div>
+            <span class="player-role-badge">AWPer</span>
+            <h1 class="player-nick">m0NESY</h1>
+            <p class="player-realname">
+              <img src="https://flagcdn.com/w20/ru.png" alt="Rússia" class="flag-icon">
+              Ilya Osipov
+            </p>
+          </div>
+          <div class="player-actions">
+            <a class="btn-hltv btn-blue" href="#estatisticas">Ver Stats Completas</a>
+            <a class="btn-hltv btn-dark" href="#colecao">Ver Stickers</a>
+          </div>
+        </div>
+
+        <p class="player-bio">
+          Prodígio russo do Counter-Strike, reconhecido mundialmente pelos reflexos ultrarrápidos com a AWP, domínio mecânico e agressividade decisiva em grandes finais.
+        </p>
+
+        <!-- Tabela de Informações Estilo HLTV -->
+        <div class="player-info-table">
+          <div class="info-row">
+            <span class="info-label">Idade</span>
+            <span class="info-value">21 anos (1 de Maio, 2005)</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Equipe Atual</span>
+            <span class="info-value team-highlight">
+              <span class="team-dot"></span> Team Falcons
+            </span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Função Principal</span>
+            <span class="info-value">AWPer / Star Player</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Conquista Destaque</span>
+            <span class="info-value">Campeão & MVP — IEM Cologne Major 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Barra de Estatísticas Rápidas Estilo HLTV Featured Ratings -->
+    <section class="hltv-box quick-ratings">
+      <div class="rating-cell">
+        <span class="rating-title">Rating 2.1</span>
+        <strong class="rating-num good">1.25</strong>
+        <span class="rating-sub">Carreira (992 mapas)</span>
+      </div>
+      <div class="rating-cell">
+        <span class="rating-title">DPR</span>
+        <strong class="rating-num good">0.59</strong>
+        <span class="rating-sub">Mortes por round</span>
+      </div>
+      <div class="rating-cell">
+        <span class="rating-title">KAST</span>
+        <strong class="rating-num good">74.9%</strong>
+        <span class="rating-sub">Rounds com impacto</span>
+      </div>
+      <div class="rating-cell">
+        <span class="rating-title">ADR</span>
+        <strong class="rating-num good">80.2</strong>
+        <span class="rating-sub">Dano médio / round</span>
+      </div>
+      <div class="rating-cell">
+        <span class="rating-title">KPR</span>
+        <strong class="rating-num good">0.79</strong>
+        <span class="rating-sub">Abates por round</span>
+      </div>
+      <div class="rating-cell">
+        <span class="rating-title">Headshots</span>
+        <strong class="rating-num">52.0%</strong>
+        <span class="rating-sub">Precisão de HS</span>
+      </div>
+    </section>
+
+    <!-- Seção de Carreira & Histórico de Equipes (Estilo HLTV Teams / Trophies) -->
+    <section class="hltv-section" id="historia">
+      <div class="section-bar">
+        <h2>Histórico de Carreira & Troféus</h2>
+        <span class="section-tag">TRAJETÓRIA PROFISSIONAL</span>
+      </div>
+
+      <div class="hltv-grid-2">
+        <div class="hltv-box box-pad">
+          <h3 class="box-subtitle">Biografia Competitiva</h3>
+          <p class="text-body">
+            Ilya “m0NESY” Osipov iniciou sua jornada no Counter-Strike ainda criança, jogando no computador do irmão mais velho. Aos 14 anos já atingia o nível máximo na FACEIT, chamando a atenção das maiores organizações europeias.
+          </p>
+          <p class="text-body">
+            Após brilhar na base da NAVI Junior, foi contratado pela G2 Esports em 2022, onde se consolidou como um dos melhores AWPers da história do CS, vencendo torneios de elite como IEM Katowice e IEM Cologne antes de sua transferência histórica para a Team Falcons.
+          </p>
+
+          <div class="trophies-strip">
+            <div class="trophy-badge">
+              <span class="trophy-icon">🏆</span>
+              <div>
+                <strong>IEM Cologne Major 2026</strong>
+                <small>Campeão + HLTV MVP</small>
+              </div>
+            </div>
+            <div class="trophy-badge">
+              <span class="trophy-icon">🥇</span>
+              <div>
+                <strong>7x HLTV MVP</strong>
+                <small>Medalhas de Melhor Jogador</small>
+              </div>
+            </div>
+            <div class="trophy-badge">
+              <span class="trophy-icon">⭐</span>
+              <div>
+                <strong>#2 Top 20 HLTV</strong>
+                <small>Ranking Mundial 2024</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hltv-box box-pad">
+          <h3 class="box-subtitle">Linha do Tempo de Equipes</h3>
+          <div class="hltv-timeline">
+            <div class="tl-row">
+              <span class="tl-date">2025 – Atual</span>
+              <div class="tl-info">
+                <strong>Team Falcons</strong>
+                <p>Transferência em abril de 2025. Conquistou o IEM Cologne Major 2026 e o troféu de MVP.</p>
+              </div>
+            </div>
+            <div class="tl-row">
+              <span class="tl-date">2022 – 2025</span>
+              <div class="tl-info">
+                <strong>G2 Esports</strong>
+                <p>Eleito Novato do Ano (2022), campeão da IEM Katowice 2023 e Top #2 do mundo em 2024.</p>
+              </div>
+            </div>
+            <div class="tl-row">
+              <span class="tl-date">2020 – 2021</span>
+              <div class="tl-info">
+                <strong>NAVI Junior</strong>
+                <p>Destaque absoluto na WePlay Academy League com ratings acima de 1.30.</p>
+              </div>
+            </div>
+            <div class="tl-row">
+              <span class="tl-date">2019 – 2020</span>
+              <div class="tl-info">
+                <strong>NewBALLS / Início</strong>
+                <p>Primeiros torneios oficiais registrados na base de dados da HLTV.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Estatísticas Detalhadas (Estilo HLTV Player Stats) -->
+    <section class="hltv-section" id="estatisticas">
+      <div class="section-bar">
+        <h2>Estatísticas Detalhadas (Todos os Tempos)</h2>
+        <a href="https://www.hltv.org/stats/players/19230/m0nesy" target="_blank" rel="noopener" class="hltv-ext-link">
+          Abrir perfil oficial na HLTV.org &nearr;
+        </a>
+      </div>
+
+      <div class="hltv-box box-pad">
+        <div class="stats-bars-grid">
+          <div class="stat-line-item">
+            <div class="stat-line-head">
+              <span>Rating 2.1 (Média Geral)</span>
+              <strong class="good">1.25</strong>
+            </div>
+            <div class="hltv-progress"><div class="fill good-bg" style="width: 85%;"></div></div>
+            <small>Muito acima da média global (1.00)</small>
+          </div>
+
+          <div class="stat-line-item">
+            <div class="stat-line-head">
+              <span>KAST (Kill, Assist, Survive, Trade)</span>
+              <strong class="good">74.9%</strong>
+            </div>
+            <div class="hltv-progress"><div class="fill good-bg" style="width: 74.9%;"></div></div>
+            <small>Consistência de impacto por round</small>
+          </div>
+
+          <div class="stat-line-item">
+            <div class="stat-line-head">
+              <span>ADR (Dano Médio por Round)</span>
+              <strong class="good">80.2</strong>
+            </div>
+            <div class="hltv-progress"><div class="fill good-bg" style="width: 80.2%;"></div></div>
+            <small>Alto volume de dano com AWP e rifles</small>
+          </div>
+
+          <div class="stat-line-item">
+            <div class="stat-line-head">
+              <span>KPR (Abates por Round)</span>
+              <strong class="good">0.79</strong>
+            </div>
+            <div class="hltv-progress"><div class="fill blue-bg" style="width: 79%;"></div></div>
+            <small>Média de eliminações por rodada</small>
+          </div>
+
+          <div class="stat-line-item">
+            <div class="stat-line-head">
+              <span>DPR (Mortes por Round)</span>
+              <strong class="good">0.59</strong>
+            </div>
+            <div class="hltv-progress"><div class="fill good-bg" style="width: 68%;"></div></div>
+            <small>Excelente taxa de sobrevivência</small>
+          </div>
+
+          <div class="stat-line-item">
+            <div class="stat-line-head">
+              <span>Porcentagem de Headshots</span>
+              <strong>52.0%</strong>
+            </div>
+            <div class="hltv-progress"><div class="fill blue-bg" style="width: 52%;"></div></div>
+            <small>Alta precisão mesmo jogando de AWP</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Venda de Stickers (Com Imagens Reais dos Stickers do m0NESY) -->
+    <section class="hltv-section" id="colecao">
+      <div class="section-bar">
+        <h2>Stickers & Colecionáveis — m0NESY</h2>
+        <span class="section-tag">VITRINE DE PRODUTOS</span>
+      </div>
+
+      <div class="hltv-notice">
+        <strong>AVISO:</strong> Vitrine demonstrativa de stickers digitais do Counter-Strike. Nenhuma cobrança real será efetuada.
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- Sticker 1: Gold -->
+        <article class="product-card">
+          <div class="sticker-stage rarity-gold">
+            <span class="rarity-tag">EXTRAORDINARY (GOLD)</span>
+            <img
+              src="img/gold.png"
+              alt="Sticker m0NESY (Gold) Major"
+              class="sticker-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-type">STICKER AUTÓGRAFO • GOLD</span>
+            <h3>Sticker | m0NESY (Gold) — Major Champion</h3>
+            <p>Adesivo dourado oficial com assinatura do m0NESY para aplicar nas suas armas no CS2.</p>
+            <div class="product-buy">
+              <strong>R$ 29,90</strong>
+              <button class="add-to-cart" data-id="gold26">+ Carrinho</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sticker 2: Holo -->
+        <article class="product-card">
+          <div class="sticker-stage rarity-holo">
+            <span class="rarity-tag">EXOTIC (HOLO)</span>
+            <img
+              src="img/holografico.png"
+              alt="Sticker m0NESY (Holo)"
+              class="sticker-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-type">STICKER AUTÓGRAFO • HOLO</span>
+            <h3>Sticker | m0NESY (Holo) — Highlights</h3>
+            <p>Adesivo holográfico multicolorido com o autógrafo exclusivo de Ilya Osipov.</p>
+            <div class="product-buy">
+              <strong>R$ 19,90</strong>
+              <button class="add-to-cart" data-id="holo26">+ Carrinho</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sticker 3: Glitter / Foil -->
+        <article class="product-card">
+          <div class="sticker-stage rarity-glitter">
+            <span class="rarity-tag">REMARKABLE (GLITTER)</span>
+            <img
+              src="img/foil.png"
+              alt="Sticker m0NESY (Glitter)"
+              class="sticker-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-type">STICKER AUTÓGRAFO • GLITTER</span>
+            <h3>Sticker | m0NESY (Glitter) — Edition</h3>
+            <p>Adesivo com acabamento brilhante em relevo metálico da coleção competitiva.</p>
+            <div class="product-buy">
+              <strong>R$ 9,90</strong>
+              <button class="add-to-cart" data-id="champ26">+ Carrinho</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sticker 4: Paper -->
+        <article class="product-card">
+          <div class="sticker-stage rarity-paper">
+            <span class="rarity-tag">HIGH GRADE (PAPER)</span>
+            <img
+              src="img/papel.png"
+              alt="Sticker m0NESY (Paper)"
+              class="sticker-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-type">STICKER AUTÓGRAFO • PAPER</span>
+            <h3>Sticker | m0NESY — Career Paper</h3>
+            <p>Versão clássica de torneio com a assinatura oficial do jogador para colecionadores.</p>
+            <div class="product-buy">
+              <strong>R$ 7,90</strong>
+              <button class="add-to-cart" data-id="bud25">+ Carrinho</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section class="hltv-section" id="contato">
+      <div class="section-bar">
+        <h2>Contato & Feedback do Projeto</h2>
+        <span class="section-tag">FORMULÁRIO</span>
+      </div>
+
+      <div class="hltv-box box-pad contact-grid">
+        <div>
+          <h3 class="box-subtitle">Envie uma mensagem</h3>
+          <p class="text-body">
+            Tem alguma dúvida, sugestão ou avaliação sobre este trabalho inspirado no portal HLTV.org? Preencha os campos ao lado para registrar sua mensagem no banco de dados.
+          </p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+          <label for="name">Nome</label>
+          <input id="name" name="name" type="text" placeholder="Seu nome" required minlength="2">
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="seuemail@exemplo.com" required>
+
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="4" placeholder="Escreva sua mensagem..." required minlength="5"></textarea>
+
+          <button class="btn-hltv btn-blue form-submit" type="submit">Enviar Mensagem</button>
+          <p id="formFeedback" class="form-feedback" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé Estilo HLTV -->
+  <footer class="hltv-footer">
+    <div class="footer-container">
+      <div>
+        <strong>HLTV // m0NESY Player Profile</strong>
+        <p>Projeto escolar · Curso Técnico em Informática</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.hltv.org/player/19230/m0nesy" target="_blank" rel="noopener">HLTV.org</a>
+        <a href="https://www.teamfalcons.gg/" target="_blank" rel="noopener">Team Falcons</a>
+        <a href="#inicio">Topo &uarr;</a>
+      </div>
+      <small>© 2026 · Layout inspirado na HLTV.org para fins educacionais. Sem vínculo comercial com Valve, HLTV ou m0NESY.</small>
+    </div>
+  </footer>
+
+  <!-- Carrinho Lateral (Drawer) -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <span class="drawer-sub">STEAM INVENTORY / CARRINHO</span>
+        <h2>Seus Stickers <span id="drawerCount">(0)</span></h2>
+      </div>
+      <button id="closeCart" class="close-btn" aria-label="Fechar carrinho">×</button>
+    </div>
+    <div id="cartItems" class="cart-items">
+      <p class="empty-cart">Seu carrinho de stickers está vazio.</p>
+    </div>
+    <div class="drawer-footer">
+      <button id="clearCart" class="clear-cart">Limpar carrinho</button>
+      <div class="total-line">
+        <span>Total estimado</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+      <button id="checkoutBtn" class="btn-hltv btn-blue checkout-btn" disabled>Finalizar Pedido</button>
+      <small>Simulação escolar. Nenhuma compra real será realizada.</small>
+    </div>
+  </aside>
+
+  <!-- Modal de Confirmação -->
+  <div class="modal-backdrop" id="successModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="success-modal">
+      <button class="close-btn modal-close" id="closeModal" aria-label="Fechar">×</button>
+      <div class="success-icon">✓</div>
+      <h2 id="modalTitle">Pedido Registrado!</h2>
+      <p id="modalMessage">Seu pedido de demonstração foi registrado com sucesso.</p>
+      <button class="btn-hltv btn-blue" id="continueShopping">Continuar Navegando</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

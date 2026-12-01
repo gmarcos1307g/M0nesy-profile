@@ -1,0 +1,13 @@
+{
+  "name": "monesy-player-profile",
+  "version": "1.0.0",
+  "description": "Projeto escolar: perfil de jogador profissional de CS2 com loja demonstrativa e formulário conectado ao banco de dados.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2"
+  }
+}
